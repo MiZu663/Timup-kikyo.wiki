@@ -10,14 +10,14 @@ This is our agile project, our group is no.14
 [Persona](https://github.com/MiZu663/Timup-kikyo/blob/main/persona.md)
 
 # Resource 
-[Resource Iteration1](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md) 
-
-[Resource Iteration2](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%202.docx)
-
-[Resource Iteration3](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%203.docx)
+[Resource](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md) 
 
 # Meeting report
-[Meeting report](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%201.docx)
+[Meeting report Iteration1](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%201.docx)
+
+[Meeting report Iteration2](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%202.docx)
+
+[Meeting report Iteration3](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%203.docx)
 
 
 # Gantt Chart
