@@ -9,7 +9,7 @@ This is our agile project, our group is no.14
 # Persona
 [Persona](https://github.com/MiZu663/Timup-kikyo/blob/main/persona.md)
 
-#Resource 
+# Resource 
 [Resource](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md)
 
 
