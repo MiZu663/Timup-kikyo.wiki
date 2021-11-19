@@ -10,7 +10,9 @@ This is our agile project, our group is no.14
 [Persona](https://github.com/MiZu663/Timup-kikyo/blob/main/persona.md)
 
 # Resource 
-[Resource](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md)
+[Resource 1](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md)
+[Resource 2](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%202.docx)
+[Resource](1)
 
 # Meeting report
 [Meeting report](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%201.docx)
