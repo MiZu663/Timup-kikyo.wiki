@@ -24,4 +24,4 @@ This is our agile project, our group is no.14
 [Gantt Chart](https://github.com/MiZu663/Timup-kikyo/blob/main/Gantt%20chart.pdf)
 
 # Risk Register
-[Risk Register](1)
+[Risk Register](https://github.com/MiZu663/Timup-kikyo/blob/main/Risk%20register.md)
