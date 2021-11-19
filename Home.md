@@ -13,7 +13,7 @@ This is our agile project, our group is no.14
 [Resource](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md)
 
 # Meeting report
-[Meeting report](1)
+[Meeting report](https://github.com/MiZu663/Timup-kikyo/blob/main/Group%20Meeting%20Report%20Iteration%201.docx)
 
 
 # Gantt Chart
