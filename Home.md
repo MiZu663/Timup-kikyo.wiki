@@ -10,7 +10,7 @@ This is our agile project, our group is no.14
 [Persona](https://github.com/MiZu663/Timup-kikyo/blob/main/persona.md)
 
 #Resource 
-[Resource](1)
+[Resource](https://github.com/MiZu663/Timup-kikyo/blob/main/Resource%20list.md)
 
 
 # Gantt Chart
